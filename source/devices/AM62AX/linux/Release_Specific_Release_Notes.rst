@@ -34,21 +34,20 @@ found on the SDK download page or in the installed directory as indicated below.
 -  Linux Manifest: :file:`<PSDK_PATH>/manifest/software_manifest.htm`
 
 
-Release 11.03.00.03
+Release 11.03.01.01
 ===================
 
-Released on Sept 2026
+Released on Dec 2026
 
 What's new
 ----------
 
 **Processor SDK Linux AM62AX Release has following new features:**
 
-  - Third 2025 LTS Reference Release Including RT combined branch model
+  - Fourth 2025 LTS Reference Release Including RT combined branch model
   - In Vision AI SDK, CSIRX driver is now supported from FreeRTOS running on the DM-R5F core. As a result, CSIRX drivers are no longer supported in the Linux kernel.
   - EdgeAI memory carveouts now supported via `k3-am62a7-sk-edgeai.dtso <https://git.ti.com/cgit/ti-linux-kernel/ti-linux-kernel/tree/arch/arm64/boot/dts/ti/k3-am62a7-sk-edgeai.dtso?h=11.02.18>`_ in ti-linux-kernel & applied by default in the AM62A board environment via the name_overlays variable in ti-u-boot as seen in :file:`board/ti/am62ax/am62ax.env`
   - Linux EthFW client is now enabled via the :file:`k3-am62a7-sk-ethfw.dtbo` overlay
-  - Important Bug Fixes on top of Processor SDK 11.02.11.03 Release
 
 **Key Release References:**
 
@@ -63,7 +62,7 @@ What's new
   - ATF 2.13+
   - OPTEE 4.7.0+
   - TIFS Firmware / SYSFW `v11.02.10 <https://software-dl.ti.com/tisci/esd/11_02_10/release_notes/release_notes.html>`__ (Click on the link for more information)
-  - DM Firmware MSDK.11.03.00.11
+  - DM Firmware MSDK.11.03.01.06
   - Yocto scarthgap 5.0
   
 **Features no longer supported with Vision AI SDK:**
@@ -107,7 +106,7 @@ OP-TEE
 
 ti-linux-firmware
 -----------------
-| Head Commit: 2778630264cb9315d47c8585b313f04b1216a827
+| Head Commit: 7c104dc0355b6d78b4e37783ef4201f0cb2b0c8f
 
 Kernel
 ------
